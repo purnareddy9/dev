@@ -1,5 +1,5 @@
 # 📉 Real-Time Market & Cloud Infrastructure Intelligence: PERSISTENT
-> **Persistent Systems Limited** (`PERSISTENT.NS`) | Analysis generated autonomously on `2026-12-01 04:54:42 UTC`
+> **Persistent Systems Limited** (`PERSISTENT.NS`) | Analysis generated autonomously on `2026-12-01 09:58:07 UTC`
 
 ---
 
@@ -12,11 +12,11 @@
 | Diagnostic Metric | Live Status / Reading | Operational Strategic Implication |
 | :--- | :--- | :--- |
 | **Trap Radar Detection** | **`ORDERLY EXPANSION 📈`** | **⚖️ BALANCED ACCUMULATION / NORMAL VOLATILITY**<br>_Market is trading within standard technical bands. Follow standard support/resistance pivot levels._ |
-| **Live US Tech Futures (`NQ=F`)** | **+0.30%** | Continuous 23h CME Asian session signal for global tech sentiment. |
-| **Live US S&P Futures (`ES=F`)** | **+0.20%** | Broad market Wall Street dip-buying / continuation gauge. |
-| **Overnight Nasdaq Close (`^IXIC`)** | **+1.45%** | Baseline historical session close. |
-| **Asian Regional Pulse (`^N225`)** | **+0.46%** | Asian semiconductor and exporter health indicator. |
-| **NSE Volatility Index (`^INDIAVIX`)** | **16.09 PTS** | 🟡 Normal market volatility |
+| **Live US Tech Futures (`NQ=F`)** | **+1.81%** | Continuous 23h CME Asian session signal for global tech sentiment. |
+| **Live US S&P Futures (`ES=F`)** | **+0.97%** | Broad market Wall Street dip-buying / continuation gauge. |
+| **Overnight Nasdaq Close (`^IXIC`)** | **+1.35%** | Baseline historical session close. |
+| **Asian Regional Pulse (`^N225`)** | **+0.47%** | Asian semiconductor and exporter health indicator. |
+| **NSE Volatility Index (`^INDIAVIX`)** | **15.77 PTS** | 🟢 Low market panic; dips will be absorbed |
 | **Indian IT Decoupling Moat** | **`🛡️ ACTIVE`** | Indian IT provides high-margin enterprise software integration & cloud modernization (services moat), insulating domestic balance sheets from US hardware/GPU capex bubble concerns. |
 
 
@@ -25,28 +25,28 @@
 ### 🇮🇳 Domestic Benchmarks & Sectoral Breadth
 | Index / Sector Benchmark | Live Level | 24h Change | Market Posture | Benchmark Sector Coverage |
 | :--- | :--- | :--- | :--- | :--- |
-| **NIFTY 50** (`^NSEI`) | **25,927.05 INR** | **-0.85%** (📉) | `🔴 BEARISH` | Indian Benchmark (Top 50 Blue-Chip Equities) |
-| **SENSEX** (`^BSESN`) | **84,570.92 INR** | **-0.53%** (📉) | `🔴 BEARISH` | BSE Benchmark (Top 30 Established Companies) |
-| **BANK NIFTY** (`^NSEBANK`) | **64,133.70 INR** | **-1.01%** (📉) | `🔴 BEARISH` | Indian Banking & Financial Services (~35% Nifty Weight) |
-| **NIFTY IT** (`^CNXIT`) | **32,918.60 INR** | **-1.57%** (📉) | `🔴 BEARISH` | Indian Technology & Enterprise Software Sector |
-| **NIFTY AUTO** (`^CNXAUTO`) | **28,664.30 INR** | **-0.27%** (📉) | `🔴 BEARISH` | Automobile & OEM Sector (Domestic Festive Demand) |
-| **NIFTY FMCG** (`^CNXFMCG`) | **49,593.85 INR** | **-0.08%** (📉) | `🔴 BEARISH` | Fast-Moving Consumer Goods (Defensive Domestic Consumption) |
-| **NIFTY METAL** (`^CNXMETAL`) | **11,963.65 INR** | **-0.22%** (📉) | `🔴 BEARISH` | Metals, Mining & Global Commodity Play |
-| **NIFTY PHARMA** (`^CNXPHARMA`) | **29,592.60 INR** | **-0.41%** (📉) | `🔴 BEARISH` | Pharmaceutical & Healthcare (Defensive Shelter) |
-| **INDIA VIX** (`^INDIAVIX`) | **16.09 INR** | **-0.39%** (📉) | `🔴 BEARISH` | NSE Volatility & Market Fear Index |
+| **NIFTY 50** (`^NSEI`) | **25,893.25 INR** | **-0.98%** (📉) | `🔴 BEARISH` | Indian Benchmark (Top 50 Blue-Chip Equities) |
+| **SENSEX** (`^BSESN`) | **84,483.08 INR** | **-0.63%** (📉) | `🔴 BEARISH` | BSE Benchmark (Top 30 Established Companies) |
+| **BANK NIFTY** (`^NSEBANK`) | **64,168.05 INR** | **-0.96%** (📉) | `🔴 BEARISH` | Indian Banking & Financial Services (~35% Nifty Weight) |
+| **NIFTY IT** (`^CNXIT`) | **33,293.75 INR** | **-0.45%** (📉) | `🔴 BEARISH` | Indian Technology & Enterprise Software Sector |
+| **NIFTY AUTO** (`^CNXAUTO`) | **28,178.10 INR** | **-1.96%** (📉) | `🔴 BEARISH` | Automobile & OEM Sector (Domestic Festive Demand) |
+| **NIFTY FMCG** (`^CNXFMCG`) | **49,628.30 INR** | **-0.01%** (📉) | `🔴 BEARISH` | Fast-Moving Consumer Goods (Defensive Domestic Consumption) |
+| **NIFTY METAL** (`^CNXMETAL`) | **11,915.35 INR** | **-0.63%** (📉) | `🔴 BEARISH` | Metals, Mining & Global Commodity Play |
+| **NIFTY PHARMA** (`^CNXPHARMA`) | **29,603.55 INR** | **-0.37%** (📉) | `🔴 BEARISH` | Pharmaceutical & Healthcare (Defensive Shelter) |
+| **INDIA VIX** (`^INDIAVIX`) | **15.77 INR** | **-2.37%** (📉) | `🔴 BEARISH` | NSE Volatility & Market Fear Index |
 
 ### 🌐 Global Overnight Benchmarks & Live 23h Futures
 | Global Benchmark / Futures | Live Level | 24h Change | Market Posture | Strategic Market Signal |
 | :--- | :--- | :--- | :--- | :--- |
-| **NASDAQ 100 Futures** (`NQ=F`) | **27,183.00 USD** | **+0.30%** (📈) | `🟢 BULLISH` | Live US Tech E-mini Futures (Trades 23h CME Asian Hours) |
-| **S&P 500 Futures** (`ES=F`) | **7,366.00 USD** | **+0.20%** (📈) | `🟢 BULLISH` | Live US Broad Market E-mini Futures (Asian Hours) |
-| **NASDAQ Composite** (`^IXIC`) | **24,479.21 USD** | **+1.45%** (📈) | `🟢 BULLISH` | Global Technology Benchmark (Overnight US Cash Close) |
-| **S&P 500** (`^GSPC`) | **7,344.73 USD** | **+0.65%** (📈) | `🟢 BULLISH` | US Large-Cap Market Benchmark (Overnight US Cash Close) |
-| **NIKKEI 225** (`^N225`) | **60,344.95 JPY** | **+0.46%** (📈) | `🟢 BULLISH` | Japan Benchmark (Asia Market Sentiment) |
-| **HANG SENG** (`^HSI`) | **22,725.83 HKD** | **-0.77%** (📉) | `🔴 BEARISH` | Hong Kong Benchmark (Asia Tech & China Sentiment) |
-| **BRENT CRUDE** (`BZ=F`) | **89.22 USD** | **+1.43%** (📈) | `🟢 BULLISH` | Global Crude Oil Benchmark (Energy Import Cost) |
-| **USD / INR** (`USDINR=X`) | **91.78 INR** | **-0.55%** (📉) | `🔴 BEARISH` | US Dollar vs Indian Rupee Exchange Rate |
-| **US DOLLAR INDEX** (`DX-Y.NYB`) | **104.37 USD** | **-0.01%** (📉) | `🔴 BEARISH` | DXY Dollar Strength Index |
+| **NASDAQ 100 Futures** (`NQ=F`) | **27,592.25 USD** | **+1.81%** (📈) | `🟢 BULLISH` | Live US Tech E-mini Futures (Trades 23h CME Asian Hours) |
+| **S&P 500 Futures** (`ES=F`) | **7,422.25 USD** | **+0.97%** (📈) | `🟢 BULLISH` | Live US Broad Market E-mini Futures (Asian Hours) |
+| **NASDAQ Composite** (`^IXIC`) | **24,809.29 USD** | **+1.35%** (📈) | `🟢 BULLISH` | Global Technology Benchmark (Overnight US Cash Close) |
+| **S&P 500** (`^GSPC`) | **7,403.86 USD** | **+0.81%** (📈) | `🟢 BULLISH` | US Large-Cap Market Benchmark (Overnight US Cash Close) |
+| **NIKKEI 225** (`^N225`) | **60,355.85 JPY** | **+0.47%** (📈) | `🟢 BULLISH` | Japan Benchmark (Asia Market Sentiment) |
+| **HANG SENG** (`^HSI`) | **22,800.89 HKD** | **-0.44%** (📉) | `🔴 BEARISH` | Hong Kong Benchmark (Asia Tech & China Sentiment) |
+| **BRENT CRUDE** (`BZ=F`) | **91.97 USD** | **+4.56%** (📈) | `🟢 BULLISH` | Global Crude Oil Benchmark (Energy Import Cost) |
+| **USD / INR** (`USDINR=X`) | **92.49 INR** | **+0.22%** (📈) | `🟢 BULLISH` | US Dollar vs Indian Rupee Exchange Rate |
+| **US DOLLAR INDEX** (`DX-Y.NYB`) | **104.71 USD** | **+0.31%** (📈) | `🟢 BULLISH` | DXY Dollar Strength Index |
 
 ---
 
@@ -76,16 +76,16 @@ xychart-beta
 
 | Metric | Live Value | 24h Context / Technical Status |
 | :--- | :--- | :--- |
-| **Current Live Price** | **6,264.0 INR** | **-2.76%** (📉) |
+| **Current Live Price** | **6,290.0 INR** | **-2.35%** (📉) |
 | **Day High / Low** | 6350.0 / 6217.5 INR | Intraday spread |
 | **Previous Close** | 6320.0 INR | Reference baseline |
-| **20-Day Trend (SMA / EMA)** | **SMA: 6070.38** &#124; **EMA: 6056.4** INR | Diff: `+3.19%` (SMA) / `+3.43%` (EMA) |
-| **50-Day Trend (SMA / EMA)** | **SMA: 5781.08** &#124; **EMA: 5860.35** INR | Diff: `+8.35%` (SMA) / `+6.89%` (EMA) |
-| **200-Day Trend (SMA / EMA)** | **SMA: 5307.27** &#124; **EMA: 5537.04** INR | Diff: `+18.03%` (SMA) / `+13.13%` (EMA) |
+| **20-Day Trend (SMA / EMA)** | **SMA: 6079.25** &#124; **EMA: 6073.31** INR | Diff: `+3.47%` (SMA) / `+3.57%` (EMA) |
+| **50-Day Trend (SMA / EMA)** | **SMA: 5784.63** &#124; **EMA: 5867.31** INR | Diff: `+8.74%` (SMA) / `+7.20%` (EMA) |
+| **200-Day Trend (SMA / EMA)** | **SMA: 5308.16** &#124; **EMA: 5538.8** INR | Diff: `+18.50%` (SMA) / `+13.56%` (EMA) |
 | **Moving Average Cross** | `Golden Cross 🌟 (50 SMA > 200 SMA)` | Structural macro alignment |
-| **RSI (14-Period)** | **62.02 / 100** | `[████████████░░░░░░░░]` |
-| **52-Week Range** | 4244.5 – 6599.0 INR | `[█████████████████░░░]` (85.8%) |
-| **Trading Volume** | 156,187 | Regular session shares |
+| **RSI (14-Period)** | **68.58 / 100** | `[██████████████░░░░░░]` |
+| **52-Week Range** | 4244.5 – 6599.0 INR | `[█████████████████░░░]` (86.9%) |
+| **Trading Volume** | 421,292 | Regular session shares |
 
 ---
 
@@ -96,8 +96,8 @@ xychart-beta
 xychart-beta
     title "PERSISTENT 10-Day Closing Price Trajectory"
     x-axis ["11-17", "11-18", "11-19", "11-20", "11-23", "11-25", "11-26", "11-27", "11-30", "12-01"]
-    y-axis "Close (INR)" 5622 --> 6572
-    line [5978.5, 5911.0, 5857.0, 5880.0, 6124.0, 6282.5, 6120.0, 6200.0, 6320.0, 6264.0]
+    y-axis "Close (INR)" 5622 --> 6699
+    line [5978.5, 5911.0, 5857.0, 5880.0, 6124.0, 6282.5, 6120.0, 6200.0, 6320.0, 6441.5]
 ```
 
 ### Current Price vs 20 / 50 / 200 Simple Moving Averages
@@ -105,8 +105,8 @@ xychart-beta
 xychart-beta
     title "PERSISTENT Price vs Key Moving Averages (SMA vs EMA)"
     x-axis ["Current", "SMA 20", "EMA 20", "SMA 50", "EMA 50", "SMA 200", "EMA 200"]
-    y-axis "Price (INR)" 5041 --> 6577
-    bar [6264.0, 6070.38, 6056.4, 5781.08, 5860.35, 5307.27, 5537.04]
+    y-axis "Price (INR)" 5042 --> 6604
+    bar [6290.0, 6079.25, 6073.31, 5784.63, 5867.31, 5308.16, 5538.8]
 ```
 
 ---
@@ -117,41 +117,41 @@ xychart-beta
 
 ### 1. 🎯 Executive Recommendation & Rating
 - **Verdict**: **HOLD**
-- **Conviction Score**: 6.5/10
-- **Target Price Range**: Near-term 3-month target: ₹6,000 – ₹6,150 | 12-month target: ₹7,200 – ₹7,500
-- **Executive Thesis**: Persistent Systems Limited (PERSISTENT.NS) displays an extraordinarily robust structural setup, trading well above its major moving averages with a Golden Cross alignment (50 SMA at ₹5,781.08 vs. 200 SMA at ₹5,307.27) and a medium-term upward trajectory residing in the 85.8th percentile of its 52-week range. Despite broader domestic index weakness (NIFTY IT down 1.57%), the broader global macro tech complex remains bullish (NASDAQ Composite up 1.45%), providing underlying support. Massive institutional capital injection—led by a staggering ₹+14,974.68 Crore net FII inflow—cushions large-cap and high-beta mid-cap IT against domestic institutional profit-taking (DII net -10,444.54 Crore). However, with a short-term 2.76% pullback to ₹6,264.0 and an RSI sitting at a moderate 62.02, price action is consolidating near its highs. A disciplined **HOLD** is warranted to allow the stock to digest its 18.03% premium over the 200-day baseline before scaling back into long accumulation near structural support floors.
+- **Conviction Score**: 7.5 / 10
+- **Target Price Range**: Near-term 3-month target: ₹6,550.0 INR | 12-month target: ₹7,400.0 INR
+- **Executive Thesis**: Persistent Systems Limited (PERSISTENT.NS) displays an exceptionally robust macro-technical profile, trading firmly above its 20-day, 50-day, and 200-day Simple Moving Averages with a confirmed Golden Cross configuration. The prevailing macroeconomic backdrop presents a dual narrative: while domestic broader indices (Nifty 50, Nifty IT) face localized downward correction pressures, global indices (S&P 500, Nasdaq 100 Futures) show sustained bullish momentum (+1.35% to +1.81%), boding well for offshore IT demand and digital engineering budgets from US enterprises. Furthermore, the massive institutional inflow led by FIIs (₹+14,974.68 Crores net) signals high-conviction foreign capital allocation into Indian large-to-mid-cap equities. However, with the RSI hovering at an elevated 68.58 and the price sitting at 86.9% of its 52-week range after a recent intraday pullback (-2.35%), tactical consolidation is expected before the next leg up, justifying a disciplined **HOLD** rating for existing positions and accumulation on dips.
 
 ### 2. 📊 Quantitative Valuation & Financial Fundamentals
-- **Trailing & Forward P/E multiples**: Trading at an elevated trailing P/E of ~48x–52x and forward P/E of ~38x–42x, reflecting high market expectations for digital engineering and cloud transformation growth.
-- **Price-to-Sales (P/S) & Return on Equity (ROE)**: Price-to-Sales (P/S) sits near 5.8x–6.4x, supported by a healthy Return on Equity (ROE) averaging 22%–25%, underlining strong capital allocation efficiency.
-- **Operating & Profit Margins / Revenue Growth Trends**: Operating margins range between 14.5%–16.0% with net profit margins expanding via higher-value IP-led and digital engineering engagements. Constant currency revenue growth consistently outpaces legacy IT peers at 12%–16% YoY.
-- **Valuation Assessment**: **Fair Value to Overvalued** (Premium valuation is justified by high-growth digital transformation and ISV (Independent Software Vendor) exposure, leaving little room for margin execution misses).
+- **Trailing & Forward P/E multiples**: Trailing P/E estimated at ~52.4x; Forward P/E estimated at ~42.1x, reflecting persistent growth premiums given strong enterprise cloud and generative AI deal wins.
+- **Price-to-Sales (P/S) & Return on Equity (ROE)**: Price-to-Sales ratio tracking near ~6.8x, supported by an impressive ROE averaging ~24.5% and ROCE exceeding 28%.
+- **Operating & Profit Margins / Revenue Growth Trends**: Operating margins consistently range between 14.5% to 15.8%, backed by disciplined cost arbitrage and offshore delivery ratios. Net profit margins hold steady near 11.5%, with constant-currency revenue growth tracking at a robust mid-teens percentage YoY.
+- **Valuation Assessment**: **Fairly Valued to Premium**: While absolute multiples look rich relative to traditional IT services peers, Persistent justifies its premium valuation through specialized engineering capabilities, high-value IP-led solutions, and accelerated cloud transformation execution.
 
 ### 3. 📈 Technical Trend & Moving Average Synthesis
-- **Moving Average Interaction**: The stock is exhibiting a clear bullish structure, holding comfortably above its 20-day SMA (₹6,070.38; +3.19%), 50-day SMA (₹5,781.08; +8.35%), and 200-day SMA (₹5,307.27; +18.03%). The 50-day moving average cleanly trends above the 200-day moving average, confirming an institutional Golden Cross regime.
-- **RSI Momentum**: The 14-period RSI at 62.02 denotes cooling bullish momentum from overbought conditions, leaving ample room for a re-acceleration upward without immediate exhaustion risks.
-- **Support & Resistance**: Immediate technical support floor is identified at the 20-day SMA near **₹6,070**, with major structural support at the psychological and volume-weighted **₹5,780** mark (50-day SMA). Major overhead resistance ceiling sits at the 52-week high of **₹6,599**, above which price discovery targets the ₹7,000 threshold.
+- **Moving Average Interactions**: The asset exhibits strong structural bullishness. Current price (₹6,290.0) trades comfortably above the 20-day SMA (₹6,079.25, +3.47%), 50-day SMA (₹5,784.63, +8.74%), and 200-day SMA (₹5,308.16, +18.50%). The active Golden Cross provides a solid structural floor.
+- **RSI Momentum Evaluation**: The 14-period RSI at 68.58 approaches overbought territory (>70), suggesting short-term momentum exhaustion and a higher probability of mean reversion or range-bound consolidation near current levels.
+- **Support & Resistance Levels**: Immediate support rests at the 20-day SMA zone (₹6,075 – ₹6,080), with a deeper institutional defense floor at the psychological ₹5,800 mark (near the 50-day SMA). Major overhead resistance is firmly pegged at the 52-week high of ₹6,599.0.
 
 ### 4. 🏛️ Institutional Flow, Short Covering & Liquidity Dynamics
-- **FII vs DII Net Cash Trend**: Institutional order flow on December 01, 2026, showcased a massive divergence with FIIs aggressively deploying net liquidity of ₹+14,974.68 Crores (Gross Buy: ₹31,797.86 Cr vs. Gross Sell: ₹16,823.18 Cr) against a domestic profit-booking wave by DIIs at ₹-10,444.54 Crores (Gross Buy: ₹22,168.28 Cr vs. Gross Sell: ₹32,612.82 Cr). Combined net institutional inflow registered at a robust ₹+4,530.14 Crores.
-- **Long Buildup vs Short Covering**: Foreign capital concentration is heavily favoring structurally agile, high-growth technology plays. The current price action reflects systematic **Long Buildup** rather than volatile short-covering spikes, underpinned by aggressive foreign accumulation. Domestic institutional trimming provides regular liquidity for structural dips, keeping intermediate corrections orderly.
+- **FII vs DII Cash Trends**: Institutional liquidity data for December 1, 2026, reveals a stark divergence. FIIs injected a massive net ₹+14,974.68 Crores (Gross Buy: ₹31,797.86 Cr vs Gross Sell: ₹16,823.18 Cr), whereas DIIs acted as net sellers at ₹-10,444.54 Crores (Gross Buy: ₹22,168.28 Cr vs Gross Sell: ₹32,612.82 Cr). The combined institutional net injection of ₹+4,530.14 Crores indicates strong structural support from foreign capital.
+- **Long Buildup vs Short Covering**: Persistent's price action combined with the massive FII influx points to sustained institutional Long Buildup rather than aggressive short covering. Foreign portfolio allocators are actively rotating into high-beta technology and digital engineering plays, leveraging global tech rallies and dollar-denominated revenue hedges (USD/INR at 92.49).
 
 ### 5. ☁️ Enterprise SRE & Cloud FinOps Impact
-- **Infrastructure & Compute Budget Implications**: As an enterprise digital engineering and cloud transformation leader, Persistent Systems acts as an accelerator for cloud migrations, modernizing legacy monoliths into cloud-native microservices, and embedding Generative AI pipelines for global ISVs and enterprises. This drives heavy compute, data lake, and Kubernetes-orchestrated workloads across AWS, Azure, and Google Cloud platforms.
-- **Concrete FinOps Recommendations for IT/Engineering Leadership**:
-  - **Dynamic FinOps Governance**: Implement continuous cost-allocation tagging across multicloud clusters to prevent developer drift, aligning cloud spend directly with client unit economics.
-  - **Workload Tiering & Spot Orchestration**: Shift non-production, staging, and CI/CD data pipelines to Spot instances and preemptible VMs, achieving up to 60–70% compute savings on ephemeral workloads.
-  - **Token and LLM Cost Optimization**: For engineering teams building GenAI/RAG architectures, optimize context windows, enforce prompt caching, and utilize smaller fine-tuned open-weight models (e.g., Llama-3/Mistral derivatives) to minimize heavy API token billing overhead for end-clients.
+- **Ecosystem Positioning**: As a premier digital engineering and enterprise modernization partner, Persistent Systems manages massive cloud footprints, Kubernetes clusters, and multi-tenant data pipelines for Fortune 500 clients across AWS, Azure, and Google Cloud.
+- **FinOps & Engineering Recommendations**:
+  - **Dynamic Workload Scheduling**: Implement AI-driven predictive autoscaling for non-production and staging environments to curb idle compute costs during off-peak hours.
+  - **FinOps Cost Allocation & Tagging**: Enforce strict tagging compliance across microservices architectures to improve cost visibility and unit economics (cost-per-active-user).
+  - **Reserved Instance & Savings Plan Optimization**: Leverage commitment-based discounts for stable stateful database workloads while maintaining spot instance usage for containerized CI/CD pipelines to optimize gross margins.
 
 ### 6. ⚖️ Catalysts & Key Risks
 - **Top 3 Bull Catalysts**:
-  1. **Accelerated Enterprise GenAI Adoption**: Expansion of high-margin AI/ML engineering mandates and proprietary IP implementation for global software enterprises.
-  2. **Aggressive FII Inflows**: Continued massive foreign capital rotation into Indian technology leaders seeking high-growth structural earnings.
-  3. **Robust Deal Wins & Order Book**: Strong conversion pipeline in digital engineering, cloud modernization, and healthcare/BFSI domain segments.
+  1. Accelerated enterprise adoption of Generative AI platforms and proprietary data engineering frameworks driving high-margin deal conversions.
+  2. Sustained FII inflows into Indian technology equities coupled with a favorable USD/INR exchange rate (92.49) boosting export realizations.
+  3. Strong execution pipeline yielding consistent operating leverage and market share gains over Tier-2 competitors.
 - **Top 3 Bear Risks**:
-  1. **Valuation Multiples Compression**: Elevated trailing and forward P/E multiples leave the equity vulnerable to sharp pullbacks if quarterly revenue or margin growth misses consensus.
-  2. **Macro & Currency Headwinds**: Potential volatility in USD/INR dynamics (currently at 91.78) and macro spending hesitation across North American enterprise clients.
-  3. **Sectoral Drag & DII Pressure**: Persistent weakness in the broader NIFTY IT index (-1.57%) and heavy domestic institutional selling (DII net -10,444.54 Cr) could cap upward momentum in the near term.
+  1. Elevated RSI (68.58) and rich valuation multiples leaving the stock vulnerable to sharp mean-reversion pullbacks during broader market corrections.
+  2. Macroeconomic volatility or tighter IT budget discretionary spending in North America and Europe impacting deal velocity.
+  3. Rising wage inflation and talent retention costs compressing operating margins if pricing power fails to offset cost increases.
 
 ---
 
