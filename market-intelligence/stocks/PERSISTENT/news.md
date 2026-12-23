@@ -1,5 +1,5 @@
 # 📰 Live News & Financial Catalyst Feed: PERSISTENT (Persistent Systems Limited)
-> *Last updated: `2026-12-22 10:09:26 UTC`*
+> *Last updated: `2026-12-23 09:51:15 UTC`*
 
 _No recent breaking news found for this ticker._
 
